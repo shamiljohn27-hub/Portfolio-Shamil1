@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Shamil Sharifi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Shamil Sharifi</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="portfolio.html">Portfolio</a> 
+                <a class="nav-link active" href="contact.html">Contact</a> 
+            </div>
+        </div>
+    </nav>
+
+    <header class="container py-5 text-center">
+        <h1 class="display-4 text-primary">Contacteer Mij</h1>
+        <p class="lead text-white">Heb je een vraag? Stuur gerust een bericht.</p>
+    </header>
+
+    <main class="container my-5">
+        <div class="row g-5">
+            <div class="col-md-6">
+                <form name="contact" method="POST" data-netlify="true" class="bg-dark p-4 rounded border border-primary shadow">
+                    <div class="mb-3">
+                        <label class="form-label text-white">Naam</label>
+                        <input type="text" name="name" class="form-control" placeholder="Jouw naam" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-white">E-mail</label>
+                        <input type="email" name="email" class="form-control" placeholder="naam@voorbeeld.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-white">Bericht</label>
+                        <textarea name="message" class="form-control" rows="4" placeholder="Wat kan ik voor je doen?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Verzenden</button>
+                    
+                    <div class="text-center mt-4 text-white">
+                        <a href="https://instagram.com" class="text-white me-4 text-decoration-none"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="https://facebook.com" class="text-white text-decoration-none"><i class="fab fa-facebook fa-2x"></i></a>
+                        <p class="mt-3">tel +32 48 52 25<br>info@systeem.be</p>
+                    </div>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="text-primary mb-3 text-center">Waar kan u ons vinden?</h3>
+                <div id="map" style="height: 440px;" class="rounded border border-primary shadow"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 border-top border-primary mt-5 text-white">
+        <p>&copy; 2026 Shamil Sharifi</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
